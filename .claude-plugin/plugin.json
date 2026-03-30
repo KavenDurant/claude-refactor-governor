@@ -1,0 +1,20 @@
+{
+  "name": "claude-refactor-governor",
+  "version": "0.1.0",
+  "description": "Governance-style refactor guidance for Claude Code with API preservation, scaffold alignment, and standardization rules.",
+  "author": {
+    "name": "Luo Jiaxin"
+  },
+  "repository": "https://github.com/KavenDurant/claude-refactor-governor",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "skill",
+    "refactor",
+    "governance",
+    "api-preservation",
+    "scaffold-alignment",
+    "standardization"
+  ]
+}
